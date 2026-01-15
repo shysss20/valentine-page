@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Comic Sans MS", "Poppins", cursive;
+}
+
+body { overflow: hidden; }
+
+.screen {
+  display: none;
+  height: 100vh;
+  width: 100vw;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.screen.active { display: flex; }
+
+/* BACKGROUNDS */
+.intro { background: url("images/intro.jpeg") center/cover no-repeat; }
+.question { background: url("images/valentine-bg.jpeg") center/cover no-repeat; }
+.reasons, .reason-page { background: url("images/reason-bg.jpeg") center/cover no-repeat; }
+
+.yes-page {
+  background: radial-gradient(circle, #ffd1e8, #ff8dc7);
+}
+
+.no-page {
+  background: linear-gradient(#ffd1dc, #ff9acb);
+}
+
+/* TEXT */
+.question-text { font-size: 60px; margin-bottom: 40px; }
+.yay-text { font-size: 70px; }
+
+#reasonTitle {
+  font-size: 55px;
+  margin-top: 40px;
+  color: #ff2f92;
+}
+
+#reasonText {
+  font-size: 34px;
+  max-width: 80%;
+  margin: auto;
+  margin-top: 80px;
+  line-height: 1.6;
+  color: #b30059;
+}
+
+/* BUTTONS */
+.btn-3d {
+  background: #ff69b4;
+  color: white;
+  font-size: 30px;
+  padding: 18px 50px;
+  border-radius: 40px;
+  border: none;
+  box-shadow: 0 8px #c2185b;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  margin: 10px;
+}
+
+.btn-3d:active {
+  box-shadow: 0 3px #c2185b;
+  transform: translateY(5px);
+}
+
+.big { font-size: 42px; }
+
+/* IMAGES */
+.cat { width: 260px; }
+.no-img { width: 300px; }
+
+/* PARTY POPPERS */
+.poppers {
+  font-size: 60px;
+  animation: float 2s infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* BACK */
+.back {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+}
+
+/* GLITTER SPARKLES */
+.sparkle {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: rgba(255,255,255,0.9);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: sparkleFloat 3s linear infinite;
+}
+
+@keyframes sparkleFloat {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-120vh); opacity: 0; }
+}
+
+
+
+

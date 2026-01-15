@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="intro" class="screen active intro">
+  <button id="startBtn" class="btn-3d big">Let’s get started 💕</button>
+</section>
+
+<section id="question" class="screen question">
+  <h1 class="question-text">Will you be my Valentine? 💖</h1>
+  <div class="btn-row">
+    <button class="btn-3d yes-btn" onclick="yesClick()">YES 💕</button>
+    <button class="btn-3d no-btn" onclick="noClick()">NO 😏</button>
+  </div>
+</section>
+
+<section id="yesPage" class="screen yes-page">
+  <div class="poppers">🎉 🎊 🎉 🎊 🎉 🎊</div>
+  <h1 class="yay-text">YAYYYYY i love youuuu💖</h1>
+  <img src="images/cat.gif" class="cat">
+  <button class="btn-3d next" onclick="goReasons()">Next ➜</button>
+  <button class="btn-3d back" onclick="backToQuestion()">⬅ Back</button>
+</section>
+
+<section id="noPage" class="screen no-page">
+  <h1 class="yay-text">hehe i dont care you will still be my valentine baby😌💗</h1>
+  <img src="images/no-pic.jpeg" class="no-img">
+  <button class="btn-3d back" onclick="backToQuestion()">⬅ Back</button>
+</section>
+
+<section id="reasons" class="screen reasons">
+  <h1 class="reason-title">Reasons I Love You 💕</h1>
+  <div class="reason-buttons">
+    <button class="btn-3d reason" onclick="openReason(1)">Reason 1</button>
+    <button class="btn-3d reason" onclick="openReason(2)">Reason 2</button>
+    <button class="btn-3d reason" onclick="openReason(3)">Reason 3</button>
+  </div>
+  <button class="btn-3d back" onclick="backToQuestion()">⬅ Back</button>
+</section>
+
+<section id="reasonPage" class="screen reason-page">
+  <h1 id="reasonTitle"></h1>
+  <p id="reasonText"></p>
+  <button class="btn-3d back" onclick="backToReasons()">⬅ Back</button>
+</section>
+
+<audio id="introMusic" src="sounds/yes-yay.mpeg" loop></audio>
+<audio id="yesMusic" src="music/soft.mpeg" loop></audio>
+<audio id="noMusic" src="sounds/no-sound.mpeg" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
